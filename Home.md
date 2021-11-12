@@ -4,7 +4,8 @@
 
 
 <h3>브랜치 전략</h3>
-<a href="https://techblog.woowahan.com/2553/">깃 플로우</a> ㄱ ㄱ
+<a href="https://techblog.woowahan.com/2553/">깃 플로우</a>
++이슈도 빡세게 써봅시다!!!
 
 <h3>코딩 컨벤션</h3>
 
