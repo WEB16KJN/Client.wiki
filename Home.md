@@ -3,11 +3,65 @@
 </div>
 
 
-<h3>브랜치 전략</h3>
+<h1>브랜치 전략</h1>
 <a href="https://techblog.woowahan.com/2553/">깃 플로우</a>
 +이슈도 빡세게 써봅시다!!!
 
-<h3>코딩 컨벤션</h3>
+<h1>코딩 컨벤션</h1>
+## 컴포넌트 선언
 
+최상위는 function ~
+
+아래 함수는 const ~
+
+```jsx
+function Component() {
+  
+  const handleaaaa = () => {
+    
+  }
+  
+}
+```
+
+
+
+## 핸들러 함수
+
+기능 기준으로 쓴다.
+
+
+
+## 컴포넌트 이름
+
+1. `buttonSearch`
+
+2. `searchButton` ✅
+
+3. `btnSearch`
+
+4. `searchBtn`
+
+
+
+### style 붙인 거
+
+스타일만을 위해서 만든 컴포넌트는 styled를 붙이자
+
+❌  `StyledDiv`
+
+`StyledTitle`
+
+`StyledWrapper`
+
+`StyledImage`
+
+
+
+## export , import
+
+export한 친구의 이름 바꿔서 쓰지 말기!
+
+안 그래도 되도록 변수/함수 이름은 자세하게 쓰기
 
 <h3>역할 분담</h3>
